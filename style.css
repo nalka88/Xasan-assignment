@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #b7d2ea;
+    font-family: Times New Roman, serif;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background: #dceaf7;
+}
+
+header {
+    background: #2f5d8c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 50px;
+    text-shadow: 4px 4px 8px #000;
+}
+
+.content {
+    display: flex;
+}
+
+aside {
+    width: 20%;
+    background: #ececec;
+    padding-top: 40px;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside ul li {
+    margin: 10px 0;
+    padding-left: 60px;
+}
+
+aside ul li a {
+    text-decoration: none;
+    color: navy;
+    font-size: 18px;
+}
+
+main {
+    width: 80%;
+    padding: 15px;
+}
+
+.banner {
+    background: url("world.jpg") center/cover;
+    border: 6px dashed #f0e68c;
+    text-align: center;
+    padding: 40px;
+    margin-bottom: 25px;
+}
+
+.banner h2 {
+    color: white;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.news {
+    overflow: hidden;
+}
+
+.news img {
+    width: 160px;
+    height: 150px;
+    float: left;
+    margin-right: 15px;
+}
+
+.news p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #2b2148;
+}
+
+h3 {
+    margin-top: 20px;
+    background: white;
+    padding: 10px;
+    color: #2b2148;
+    box-shadow: 3px 3px 8px gray;
+}
+
+.countries {
+    margin-top: 20px;
+    margin-left: 40px;
+    font-size: 18px;
+}
+
+footer {
+    background: #203d68;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-style: italic;
+}
